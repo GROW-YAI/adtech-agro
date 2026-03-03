@@ -15,9 +15,9 @@ const Navbar = () => {
       <div className="max-w-screen-xl mx-auto px-4 flex items-center justify-between h-16">
         {/* Logo */}
         <div className="flex items-center space-x-2">
-          <img
+<img
             src={logo}
-            alt="logo"
+            alt="Adtech Agro Limited logo"
             className="h-10 w-auto md:h-12 transition-transform duration-300"
           />
         </div>
