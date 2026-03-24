@@ -103,9 +103,9 @@ const Testimonials = () => {
             >
               {/* Profile Image */}
               <div className="w-20 h-20 rounded-full overflow-hidden flex-shrink-0 border-4 border-yellow-400 shadow-md">
-                <motion.img
+<motion.img
                   src={testimonial.image}
-                  alt={testimonial.name}
+                  alt={`Profile photo of ${testimonial.name}`}
                   className="w-full h-full object-cover"
                   whileHover={{ scale: 1.1 }}
                   transition={{ duration: 0.3 }}

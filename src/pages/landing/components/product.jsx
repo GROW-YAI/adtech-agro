@@ -64,11 +64,11 @@ const Product = () => {
               className="relative bg-white overflow-hidden rounded-lg shadow-md transform transition-all duration-500 group hover:scale-105 hover:shadow-xl"
             >
               {/* Product Image */}
-              <img
-                src={product.image}
-                alt={`Product ${product.id}`}
-                className="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110 rounded-t-lg"
-              />
+<img
+        src={product.image}
+        alt={`${product.description} product image`}
+        className="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110 rounded-t-lg"
+      />
 
               {/* Product Info */}
               <div className="p-6 text-center">

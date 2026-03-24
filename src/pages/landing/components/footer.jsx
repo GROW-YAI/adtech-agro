@@ -11,7 +11,7 @@ const Footer = () => {
           {/* Column 1: Brand and Description */}
           <div className="text-center md:text-left">
             <div className="w-32 sm:w-40 mx-auto md:mx-0">
-              <img src={logo} alt="logo" className="rounded-lg shadow-lg" />
+<img src={logo} alt="Adtech Agro Limited logo" className="rounded-lg shadow-lg" />
             </div>
             <p className="text-gray-300 text-sm sm:text-base mt-5 leading-relaxed">
               Your trusted source for premium poultry feed, delivering sustainable and high-quality solutions to enhance your farm's productivity.
